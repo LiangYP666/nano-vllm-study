@@ -10,6 +10,23 @@
 
 A lightweight vLLM implementation built from scratch.
 
+本仓库在原仓库的基础上增加了中文注释。
+
+nano-vLLM参考文章：
+
+孙钦华：
+
+https://zhuanlan.zhihu.com/p/1977336847567983629
+
+kaiyuan：
+
+https://zhuanlan.zhihu.com/p/2010638958783131701
+
+https://zhuanlan.zhihu.com/p/2008285806222132143
+
+https://zhuanlan.zhihu.com/p/1988193790129902960
+
+
 ## Key Features
 
 * 🚀 **Fast offline inference** - Comparable inference speeds to vLLM

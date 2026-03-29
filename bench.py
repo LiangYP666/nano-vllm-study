@@ -30,3 +30,13 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+"""
+两阶段执行：区分 Prefill（计算密集）和 Decode（访存密集）
+动态调度：Continuous Batching，抢占机制保证前进性
+页式 KV Cache：按需分配，链式哈希实现 Prefix Cache
+CUDA Graph：降低 Decode 阶段的 Kernel Launch 开销
+张量并行：多卡推理，列并行 + 行并行组合
+算子优化：torch.compile 融合，Triton 自定义 Kernel
+"""
